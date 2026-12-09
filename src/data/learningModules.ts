@@ -1,0 +1,191 @@
+import type { LearningModule, ChallengeItem } from '../types/cybershield';
+
+export const LEARNING_MODULES: LearningModule[] = [
+  {
+    id: 'phishing-email-safety',
+    title: 'Phishing & Email Safety',
+    shortDescription:
+      'Spot fake sender addresses, urgent manipulation tactics, and deceptive links before you click.',
+    category: 'Threats',
+    difficulty: 'Beginner',
+    duration: '10 min',
+    iconName: 'MailWarning',
+    route: '/phishing',
+    keyTakeaways: [
+      'Always inspect the actual sender domain, not just the display name.',
+      'Urgent threats ("Account suspended in 2 hours!") are a classic social engineering tactic.',
+      'Hover over links to verify the destination domain without clicking.',
+    ],
+    actionTip: 'Practice identifying 10+ realistic phishing emails in the Phishing Simulator.',
+  },
+  {
+    id: 'online-scams',
+    title: 'Online Scams',
+    shortDescription:
+      'Recognize fake job offers, lottery prizes, fraudulent UPI/QR requests, and shopping traps.',
+    category: 'Threats',
+    difficulty: 'Beginner',
+    duration: '12 min',
+    iconName: 'AlertTriangle',
+    route: '/scam-challenge',
+    keyTakeaways: [
+      'You never need to pay a fee or scan a QR code to receive money or a prize.',
+      'Verify job offers and scholarships through official institutional websites.',
+      'Be skeptical of "too-good-to-be-true" discounts on unfamiliar stores.',
+    ],
+    actionTip: 'Test your instincts in the timed Spot the Scam Challenge.',
+  },
+  {
+    id: 'password-security',
+    title: 'Password Security',
+    shortDescription:
+      'Build strong, unique passphrases and protect accounts with multifactor authentication (MFA).',
+    category: 'Security',
+    difficulty: 'Beginner',
+    duration: '8 min',
+    iconName: 'KeyRound',
+    route: '/password',
+    keyTakeaways: [
+      'Length matters more than complex symbols alone—aim for 14+ characters or passphrases.',
+      'Never reuse the same password across email, banking, and social accounts.',
+      'Enable app-based or hardware MFA wherever available.',
+    ],
+    actionTip: 'Test password patterns locally in the Password Strength Analyzer.',
+  },
+  {
+    id: 'digital-footprints',
+    title: 'Digital Footprints',
+    shortDescription:
+      'Understand how posts, tags, usernames, and app permissions build a permanent online profile.',
+    category: 'Privacy',
+    difficulty: 'Intermediate',
+    duration: '10 min',
+    iconName: 'Fingerprint',
+    route: '/digital-footprint',
+    keyTakeaways: [
+      'Every public post, comment, and photo contributes to your searchable digital footprint.',
+      'Reusing the same username across platforms makes cross-site tracking easy.',
+      'Review app permissions regularly and revoke access you no longer need.',
+    ],
+    actionTip: 'Explore how actions connect to exposed data in the Digital Footprint Explorer.',
+  },
+  {
+    id: 'social-media-privacy',
+    title: 'Social Media Privacy',
+    shortDescription:
+      'Configure visibility, tagging, location sharing, and audience controls on social platforms.',
+    category: 'Privacy',
+    difficulty: 'Beginner',
+    duration: '9 min',
+    iconName: 'UserCheck',
+    route: '/learn/social-privacy',
+    keyTakeaways: [
+      'Set default post visibility to Friends/Followers rather than Public.',
+      'Disable automatic location tagging on photos and stories.',
+      'Enable tag review so you approve photos before they appear on your profile.',
+    ],
+    actionTip: 'Try adjusting mock account controls in the Social Media Privacy Simulator.',
+  },
+  {
+    id: 'cyberbullying-awareness',
+    title: 'Cyberbullying Awareness',
+    shortDescription:
+      'Respond safely to online harassment, preserve evidence, and access trusted support.',
+    category: 'Wellbeing',
+    difficulty: 'Beginner',
+    duration: '10 min',
+    iconName: 'HeartHandshake',
+    route: '/cyberbullying',
+    keyTakeaways: [
+      'Harassment is never the target’s fault—you do not have to handle it alone.',
+      'Save screenshots, URLs, and timestamps before blocking or reporting.',
+      'Use platform reporting tools and reach out to trusted adults or official helplines.',
+    ],
+    actionTip: 'Practice safe response decisions in the Cyberbullying Response Simulator.',
+  },
+  {
+    id: 'safe-browsing',
+    title: 'Safe Browsing',
+    shortDescription:
+      'Identify fake website clones, malicious pop-ups, and risky browser extensions.',
+    category: 'Security',
+    difficulty: 'Intermediate',
+    duration: '10 min',
+    iconName: 'GlobeLock',
+    route: '/learn/safe-browsing',
+    keyTakeaways: [
+      'HTTPS only encrypts traffic—it does not guarantee a website is legitimate.',
+      'Avoid downloading software or browser updates from random pop-up banners.',
+      'Check domain spelling carefully for lookalike characters (typosquatting).',
+    ],
+    actionTip: 'Complete the Safe Browsing & Fake Website Detection challenges.',
+  },
+  {
+    id: 'mobile-security',
+    title: 'Mobile Security',
+    shortDescription:
+      'Protect your smartphone from shady APKs, public Wi-Fi risks, and excessive app permissions.',
+    category: 'Security',
+    difficulty: 'Intermediate',
+    duration: '9 min',
+    iconName: 'Smartphone',
+    route: '/privacy-assessment',
+    keyTakeaways: [
+      'Install apps only from official app stores and check developer details.',
+      'Avoid banking or sensitive logins on unencrypted public Wi-Fi.',
+      'Keep your OS and apps updated to patch known security flaws.',
+    ],
+    actionTip: 'Evaluate your mobile and privacy habits in the Online Privacy Assessment.',
+  },
+];
+
+export const CYBER_CHALLENGES: ChallengeItem[] = [
+  {
+    id: 'daily-phishing-3',
+    title: 'Spot 3 Phishing Red Flags',
+    description: 'Complete at least 3 scenarios in the Phishing Email Simulator.',
+    type: 'Daily',
+    points: 30,
+    targetRoute: '/phishing',
+  },
+  {
+    id: 'daily-passphrase',
+    title: 'Craft a Strong Passphrase',
+    description: 'Test a 14+ character passphrase in the Password Strength Analyzer.',
+    type: 'Daily',
+    points: 25,
+    targetRoute: '/password',
+  },
+  {
+    id: 'daily-terminology',
+    title: 'Master 5 Cyber Terms',
+    description: 'Review flashcards in the Cybersecurity Terminology Explorer.',
+    type: 'Daily',
+    points: 25,
+    targetRoute: '/learn/terminology',
+  },
+  {
+    id: 'weekly-privacy-audit',
+    title: 'Complete Privacy Assessment',
+    description: 'Finish the Online Privacy Assessment and review your risk areas.',
+    type: 'Weekly',
+    points: 75,
+    targetRoute: '/privacy-assessment',
+  },
+  {
+    id: 'weekly-scam-streak',
+    title: 'Scam Spotter Mission',
+    description: 'Play Spot the Scam and achieve a 3+ answer streak.',
+    type: 'Weekly',
+    points: 60,
+    targetRoute: '/scam-challenge',
+  },
+  {
+    id: 'weekly-cyberbullying',
+    title: 'Ally & Safety Response',
+    description: 'Complete the Cyberbullying Response Simulator scenarios.',
+    type: 'Weekly',
+    points: 50,
+    targetRoute: '/cyberbullying',
+  },
+];
